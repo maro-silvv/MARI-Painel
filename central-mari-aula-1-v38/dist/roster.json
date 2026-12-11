@@ -1,0 +1,170 @@
+[
+  {
+    "id": "1",
+    "name": "",
+    "artist": "",
+    "ig": "",
+    "genre": "",
+    "started": false
+  },
+  {
+    "id": "2",
+    "name": "MAC JULIA \\| Boteco de Piseiro",
+    "artist": "Mac Julia",
+    "niche": "[\"Pagode/Samba\"]",
+    "status": "Rascunho",
+    "ig": "",
+    "genre": "Piseiro",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "3",
+    "name": "Dã Carneiro",
+    "artist": "",
+    "status": "Rascunho",
+    "ig": "",
+    "genre": "",
+    "started": false,
+    "niche": "",
+    "mode": ""
+  },
+  {
+    "id": "4",
+    "name": "Roberto",
+    "artist": "",
+    "status": "Rascunho",
+    "ig": "",
+    "genre": "",
+    "started": false,
+    "niche": "",
+    "mode": ""
+  },
+  {
+    "id": "5",
+    "name": "Lucas Silva",
+    "artist": "Michelly",
+    "niche": "[\"Rock\"]",
+    "status": "Entregue",
+    "ig": "",
+    "genre": "Hard rock",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "6",
+    "name": "Matheus Prince",
+    "artist": "Praice ",
+    "niche": "[\"Rap/Trap\"]",
+    "status": "Rascunho",
+    "ig": "@Iampraice",
+    "genre": "Rapper",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "7",
+    "name": "OZUM-ACOMPANHAMENTO INDIVIDUAL",
+    "artist": "",
+    "status": "Rascunho",
+    "ig": "",
+    "genre": "",
+    "started": false,
+    "niche": "",
+    "mode": ""
+  },
+  {
+    "id": "8",
+    "name": "TEMPLATE",
+    "artist": "",
+    "status": "Rascunho",
+    "ig": "",
+    "genre": "",
+    "started": false
+  },
+  {
+    "id": "9",
+    "name": "Marlon P. ",
+    "artist": "Duck Trouble ",
+    "niche": "[\"Eletrônica\",\"Performance ao vivo\",\"Bastidores/produção\",\"Letras autorais\"]",
+    "status": "Entregue",
+    "ig": "@ducktrouble",
+    "genre": "House music",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "10",
+    "name": "Kyratt",
+    "artist": "Kyratt",
+    "niche": "[\"Rap/Trap\"]",
+    "status": "Entregue",
+    "ig": "@kyratt_2t",
+    "genre": "RAP",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "11",
+    "name": "Mateus Oliveira",
+    "artist": "Teuz",
+    "niche": "[\"Rap/Trap\"]",
+    "status": "Entregue",
+    "ig": "@teuz_b",
+    "genre": "Hip-Hop",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "12",
+    "name": "Arthur da Silva",
+    "artist": "Arthur da Silva",
+    "niche": "[\"MPB\",\"Pop\",\"Letras autorais\"]",
+    "status": "Entregue",
+    "ig": "@arthurdasilva____",
+    "genre": "Brega/Música Latina",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "13",
+    "name": "Rafael",
+    "artist": "",
+    "status": "Rascunho",
+    "ig": "",
+    "genre": "",
+    "started": true,
+    "niche": "",
+    "mode": ""
+  },
+  {
+    "id": "14",
+    "name": "Charllie G",
+    "artist": "Charllie G",
+    "niche": "[\"Pop\"]",
+    "status": "Entregue",
+    "ig": "@charllieg",
+    "genre": "Pop-Soul \\| RnB Pop \\| Funk-Pop \\| Dance-Pop",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "15",
+    "name": "Praice",
+    "artist": "Praice",
+    "niche": "[\"Rap/Trap\"]",
+    "status": "Entregue",
+    "ig": "@iampraice",
+    "genre": "Rap/Trap/R&B",
+    "started": true,
+    "mode": ""
+  },
+  {
+    "id": "16",
+    "name": "",
+    "artist": "",
+    "ig": "",
+    "genre": "",
+    "started": false
+  }
+]

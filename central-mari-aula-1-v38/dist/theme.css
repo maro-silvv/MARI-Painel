@@ -1,0 +1,52 @@
+.theme-toggle{position:absolute;top:max(.55rem,env(safe-area-inset-top));right:max(.7rem,env(safe-area-inset-right));z-index:8;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid var(--edge);border-radius:.65rem;background:var(--panel);color:var(--accent);box-shadow:0 2px 8px #07050b24;cursor:pointer}
+.theme-toggle:hover{border-color:var(--accent)}
+.theme-toggle span{font:1.4rem/1 'Segoe UI Symbol','Arial Unicode MS',sans-serif}
+html[data-student-site] .invite-brand{padding-inline-end:4.25rem}
+@media(min-width:741px){.admin-head{padding-inline-end:3.1rem}}
+
+html[data-theme=light]{color-scheme:light;--bg:#f6f5f9;--panel:#fff;--edge:#d9d2e4;--muted:#594e66;--text:#221a2d;--accent:#5d28aa;--brand:#7137cf;--green:#166346;--ink:#fff;--soft:#f0e9fa;--surface:#f8f5fc}
+html[data-theme=light] :is(.rail nav a:hover,.rail nav a[aria-current],.mode-switch button[aria-pressed=true],.lesson-nav button[aria-pressed=true],.studio-reference-list button[aria-pressed=true],.open-profile){background:var(--soft);color:var(--accent);border-color:#bda3e4}
+html[data-theme=light] :is(.student-row,.admin-student-card,.admin-dialog,.curriculum-card,.lesson-model,.lesson-model-help,.invite-empty,.studio-notion-research,.wizard-form details,.example-template,.activity-review,.mari-review){background:var(--panel);color:var(--text);border-color:var(--edge)}
+html[data-theme=light] :is(.student-row:hover,.curriculum-card:has(.curriculum-open:hover)){border-color:#9b75d1}
+html[data-theme=light] :is(.admin-invites,.login-panel){background:linear-gradient(135deg,#efe7fb,#fff 78%);color:var(--text);border-color:#d4bfec}
+html[data-theme=light] .login-panel{border-top-color:var(--brand)}
+html[data-theme=light] :is(.identity h2 a,.curriculum-card h3,.studio-profile .profile-group h3,.studio-page fieldset.reel-type legend,.slide-copy h2){color:var(--text)}
+html[data-theme=light] :is(.curriculum-head h2,.curriculum-mission,.curriculum-metrics dt,.admin-card-email,.admin-card-niche,.studio-intro,.studio-profile .profile-group header p,.studio-reasons .reference-next,.reel-saved,.lesson-card-topic,.lesson-transcript,.wizard-field small,.slide-copy p,.activity-table small){color:var(--muted)}
+html[data-theme=light] :is(.eyebrow,.curriculum-card .eyebrow,.curriculum-actions,.admin-invite-mark,.studio-notion-research summary,.login-panel .eyebrow,.back){color:var(--accent)}
+html[data-theme=light] .curriculum-card.is-locked{background:#f0edf4;border-color:var(--edge)}
+html[data-theme=light] :is(.curriculum-locked,.badge,.steps a,.tabs a,.secondary,.mode-switch button,.lesson-nav button,.lesson-model-section-head button,.studio-reference-list button,.reel-types button){background:var(--surface);color:var(--text);border-color:var(--edge)}
+html[data-theme=light] :is(.secondary:hover,.mode-switch button:hover,.studio-reference-list button:hover,.reel-types button:hover){background:var(--soft)}
+html[data-theme=light] :is(.admin-remove,.login-panel .login-status){color:#a52b45}
+html[data-theme=light] :is(.studio-page>.studio-panel,.studio-profile .profile-group,.curriculum-metrics,.lesson-model-head,.lesson-active-list,.invite-brand,#plan-reels){border-color:var(--edge)}
+html[data-theme=light] :is(.badge.entregue,.completion.partial){background:#fcf0cf;color:#6c4700}
+html[data-theme=light] :is(.badge.revisado,.completion.done,.curriculum-metrics .is-reviewed){background:#e3f3e9;color:#166346}
+html[data-theme=light] :is(.completion,.curriculum-progress[data-fill-state=new],.lesson-page [data-fill-state=new]){--lesson-status:#9b2842;--progress-tone:#9b2842;color:#9b2842}
+html[data-theme=light] :is(.curriculum-progress[data-fill-state=partial],.lesson-page [data-fill-state=partial]){--lesson-status:#805000;--progress-tone:#805000;color:#805000}
+html[data-theme=light] :is(.curriculum-progress[data-fill-state=done],.lesson-page [data-fill-state=done]){--lesson-status:#196546;--progress-tone:#196546}
+html[data-theme=light] progress,html[data-theme=light] .curriculum-progress progress,html[data-theme=light] .curriculum-progress progress::-webkit-progress-bar{background:#e6dfee}
+html[data-theme=light] :is(.toolbar,.wizard-form,.studio-page) :is(input,textarea,select),html[data-theme=light] :is(.admin-dialog,.admin-invites,.login-panel) :is(input,textarea,select){background:#fff;color:var(--text);border-color:#b7a9c6}
+html[data-theme=light] input::placeholder,html[data-theme=light] textarea::placeholder{color:#675a75;opacity:1}
+html[data-theme=light] .studio-page .wizard-field :is(input,textarea)::placeholder{color:#675a75;opacity:1}
+html[data-theme=light] :is(.box th,blockquote,.lesson-output,.lesson-transcript,.student-access-result,.studio-page fieldset){background:var(--surface);color:var(--text);border-color:var(--edge)}
+html[data-theme=light] :is(.studio-heart-map,.heart-map){background:radial-gradient(ellipse at top,#eee0ff 0,transparent 70%)}
+html[data-theme=light] :is(.conteudo,[data-video-tone=debate]){--heart-tone:#185888;--video-tone:#185888}
+html[data-theme=light] :is(.imagem,[data-video-tone=historia],[data-video-tone=referencia]){--heart-tone:#66309a;--video-tone:#66309a}
+html[data-theme=light] :is(.publico,[data-video-tone=musica]){--heart-tone:#136854;--video-tone:#136854}
+html[data-theme=light] :is(.caminho,[data-video-tone=previa],[data-video-tone=desejo]){--heart-tone:#884600;--video-tone:#884600}
+html[data-theme=light] :is(.musica,[data-video-tone=outro]){--heart-tone:#a12a62;--video-tone:#a12a62}
+html[data-theme=light] .studio-reasons.reason-tiles button.is-incomplete{--heart-tone:#655b70}
+html[data-theme=light] .studio-reference-area.themed.is-incomplete{--reference-tone:#655b70}
+html[data-theme=light] .studio-reasons button[aria-pressed=true]{background:color-mix(in srgb,var(--heart-tone) 8%,#fff)}
+html[data-theme=light] .studio-reasons.reason-tiles button[aria-pressed=true] .reason-reference.empty{color:var(--muted)}
+html[data-theme=light] .studio-reference-area.themed .studio-ref-editor .wizard-field :is(input,textarea,select){background:#fff;border-color:#b7a9c6}
+html[data-theme=light] .studio-status-head{--status-ink:#962743;--status-edge:#c3647b;--status-wash:#fbe3e8;background:linear-gradient(115deg,var(--status-wash),#fff 78%)}
+html[data-theme=light] .studio-status-head[data-fill-state=partial]{--status-ink:#805000;--status-edge:#bc8b36;--status-wash:#fcf0d0}
+html[data-theme=light] .studio-status-head[data-fill-state=done]{--status-ink:#196546;--status-edge:#549779;--status-wash:#e0f4e9}
+html[data-theme=light] .reel-rule{--fill:#9b2842;background:var(--surface);color:var(--text);border-color:var(--edge)}
+html[data-theme=light] .reel-rule[data-reel-fill=partial]{--fill:#805000}
+html[data-theme=light] .reel-rule[data-reel-fill=complete]{--fill:#196546}
+html[data-theme=light] .reel-rule[aria-pressed=true]{background:color-mix(in srgb,var(--fill) 8%,#fff);border-color:var(--fill)}
+html[data-theme=light] .reel-rule-cards .reel-rule[data-reel-fill=complete],html[data-theme=light] .studio-reel-focus[data-reel-fill=complete] .reel-types button[aria-pressed=true]{background:color-mix(in srgb,var(--video-tone) 8%,#fff);border-color:var(--video-tone);color:var(--video-tone)}
+html[data-theme=light] :is(.reel-play,.studio-reel-focus .reel-types button[aria-pressed=true]){background:var(--soft);color:var(--accent);border-color:#ac91cb}
+html[data-theme=light] .lesson-page [data-lesson-card]{--lesson-category:#605668;color:var(--text)}
+html[data-theme=light] .lesson-page [data-lesson-card][data-fill-state=done]{--lesson-category:var(--video-tone);background-color:color-mix(in srgb,var(--video-tone) 7%,#fff)}

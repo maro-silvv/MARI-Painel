@@ -1,0 +1,65 @@
+{
+  "id": "7",
+  "row": {
+    "Ref 2 (@)": "",
+    "Status": "Rascunho",
+    "Projeto específico": "",
+    "Recursos": "",
+    "Atualizado": "2026-12-03T15:02:16.857Z",
+    "Ref 4 (@)": "",
+    "Refs que cresceram": "formulaResult://42a23623-17b9-81e1-8d5a-000be4d58e58/42b23623-17b9-805a-8c16-dde1417d66e7/SDxnYw",
+    "Gênero principal": "",
+    "Público principal": "",
+    "Ref 5 (@)": "",
+    "Ficha do artista": "[\"https://app.notion.com/p/4302362317b98082af01f2bc903ed07e\"]",
+    "Preenchido (%)": "formulaResult://42a23623-17b9-81e1-8d5a-000be4d58e58/42b23623-17b9-805a-8c16-dde1417d66e7/Wmlrbg",
+    "Posts por semana (média)": "formulaResult://42a23623-17b9-81e1-8d5a-000be4d58e58/42b23623-17b9-805a-8c16-dde1417d66e7/ZEl0Xg",
+    "Ref 1 (@)": "",
+    "Nome artístico": "",
+    "Objetivo": "",
+    "Ref 3 (@)": "",
+    "Instagram (@)": "",
+    "Observações para a Mari": "",
+    "E-mail": "",
+    "Retorno da Mari": "",
+    "Público secundário": "",
+    "Posicionamento": "",
+    "Aluno": "OZUM-ACOMPANHAMENTO INDIVIDUAL",
+    "url": "https://app.notion.com/p/42b2362317b9805a8c16dde1417d66e7"
+  },
+  "body": "<callout icon=\"👋\" color=\"yellow_bg\">\nOlá! Preencha as etapas 1 a 5. Você só vê esta página. Seus dados e a tabela das 5 referências ficam no topo; os textos e tabelas, logo abaixo. Quando terminar, mude o <b>Status</b> (lá em cima) para <b>Entregue</b>. A Mari escreve o retorno em <b>Retorno da Mari</b>.\n</callout>\n\n<database url=\"https://app.notion.com/p/f1a2362317b983c4973081800018ba79\" data-source-url=\"collection://21723623-17b9-824b-81a6-871642097ae1\" inline=\"true\">\nMinhas 5 referências\n</database>\n\n## 1. Você\n\nNo topo da página: <b>Nicho</b>, <b>Público principal</b> (quem é, onde mora, o que escuta) e <b>Público secundário</b> (quem mais pode se interessar).\n\n## 2. Cinco referências\n\nPesquise no Instagram pessoas com quem você se identifica e que tenham público parecido. Misture tamanhos.\n\n<callout icon=\"📏\" color=\"red_bg\">\n<b>Regra:</b> no mínimo 3 das 5 referências precisam ter crescido de verdade nos últimos 1 a 3 anos. É só escolher <b>Sim</b> ou <b>Não</b> na coluna \"Cresceu 1 a 3 anos\" da tabela <b>Minhas 5 referências</b>, no topo da página.\n</callout>\n\n<b>Como preencher cada referência</b>\n\n- <b>No topo da página</b>, na tabela <b>Minhas 5 referências</b>: uma linha por referência, com @ do perfil, por que é referência, seguidores, se cresceu, posts por semana (digite só o número, ex.: 4) e tipo de legenda.\n- <b>Aqui embaixo</b>, em cada referência: os 3 conteúdos com mais engajamento dela no último mês e por que você se identifica.\n\n<callout icon=\"🎬\" color=\"gray_bg\">\n<b>Tipo de vídeo</b> (escreva um destes na coluna): Debate / História / Prévia/cover / Música com frase / Outro.\n</callout>\n\n<toggle heading=\"h4\">\nReferência 1 · 3 conteúdos com mais engajamento (último mês)\n\n| # | Tipo de vídeo | Frase inicial | Forma de edição |\n| --- | --- | --- | --- |\n| 1 |  | O que ela fala/escreve nos primeiros segundos | ex.: cortes rápidos, legenda grande |\n| 2 |  |  |  |\n| 3 |  |  |  |\n\n<b>Por que você se identifica?</b> Em 1 ou 2 frases:\n</toggle>\n\n<toggle heading=\"h4\">\nReferência 2 · 3 conteúdos com mais engajamento (último mês)\n\n| # | Tipo de vídeo | Frase inicial | Forma de edição |\n| --- | --- | --- | --- |\n| 1 |  |  |  |\n| 2 |  |  |  |\n| 3 |  |  |  |\n\n<b>Por que você se identifica?</b> Em 1 ou 2 frases:\n</toggle>\n\n<toggle heading=\"h4\">\nReferência 3 · 3 conteúdos com mais engajamento (último mês)\n\n| # | Tipo de vídeo | Frase inicial | Forma de edição |\n| --- | --- | --- | --- |\n| 1 |  |  |  |\n| 2 |  |  |  |\n| 3 |  |  |  |\n\n<b>Por que você se identifica?</b> Em 1 ou 2 frases:\n</toggle>\n\n<toggle heading=\"h4\">\nReferência 4 · 3 conteúdos com mais engajamento (último mês)\n\n| # | Tipo de vídeo | Frase inicial | Forma de edição |\n| --- | --- | --- | --- |\n| 1 |  |  |  |\n| 2 |  |  |  |\n| 3 |  |  |  |\n\n<b>Por que você se identifica?</b> Em 1 ou 2 frases:\n</toggle>\n\n<toggle heading=\"h4\">\nReferência 5 · 3 conteúdos com mais engajamento (último mês)\n\n| # | Tipo de vídeo | Frase inicial | Forma de edição |\n| --- | --- | --- | --- |\n| 1 |  |  |  |\n| 2 |  |  |  |\n| 3 |  |  |  |\n\n<b>Por que você se identifica?</b> Em 1 ou 2 frases:\n</toggle>\n\n## 3. Formatos de Reels\n\nPara cada formato, escolha até 3 Reels de referência: cole o link e escreva a frase inicial usada.\n\n<toggle heading=\"h3\">\nFormato 1 · Reels que instiga um debate\n\nFrase inicial: uma pergunta ou opinião que divide o público. Edição: falando para a câmera, texto com a pergunta.\n\n| # | Link da referência | Frase inicial usada |\n| --- | --- | --- |\n| 1 |  |  |\n| 2 |  |  |\n| 3 |  |  |\n</toggle>\n\n<toggle heading=\"h3\">\nFormato 2 · Reels que relaciona uma história\n\nFrase inicial: o momento da história que prende. Edição: cortes mais lentos, legenda grande.\n\n| # | Link da referência | Frase inicial usada |\n| --- | --- | --- |\n| 1 |  |  |\n| 2 |  |  |\n| 3 |  |  |\n</toggle>\n\n<toggle heading=\"h3\">\nFormato 3 · Reels de prévia/cover orgânico\n\nFrase inicial: \"primeira vez cantando isso\", \"prévia do que vem aí\". Edição: corte seco, luz natural, sem filtro.\n\n| # | Link da referência | Frase inicial usada |\n| --- | --- | --- |\n| 1 |  |  |\n| 2 |  |  |\n| 3 |  |  |\n</toggle>\n\n<toggle heading=\"h3\">\nFormato 4 · Reels da música com frase na tela\n\nFrase inicial: o verso mais forte, na tela, nos primeiros segundos. Edição: plano fixo ou performance com texto grande.\n\n| # | Link da referência | Frase inicial usada |\n| --- | --- | --- |\n| 1 |  |  |\n| 2 |  |  |\n| 3 |  |  |\n</toggle>\n\n## 4. Fontes das legendas\n\nEntre no [Google Fonts](https://fonts.google.com/) e cace uma fonte parecida com a da legenda de cada referência. Na última coluna, escreva tudo numa caixa só: o nome da fonte e, entre parênteses, como a legenda aparece (com ou sem efeito, com cor, maiúscula).\n\n| # | Referência | Link do Reels onde aparece a legenda | Fonte (nome + como a legenda aparece) |\n| --- | --- | --- | --- |\n| 1 |  |  | Ex.: Poppins Bold (sem efeito, branca, tudo maiúsculo) |\n| 2 |  |  |  |\n| 3 |  |  |  |\n| 4 |  |  |  |\n| 5 |  |  |  |\n\n## 5. Meu plano básico\n\n<callout icon=\"🧮\" color=\"blue_bg\">\n<b>Seu plano básico está no topo da página, no bloco \"5. Meu plano básico\".</b> Os <b>posts por semana</b> são a média da coluna \"Posts por semana\" na tabela do topo (o rodapé da coluna calcula sozinho, sem conta). Falta só você escolher o <b>tipo de legenda</b> e o <b>tipo de vídeo</b> em que vai focar (olhe qual tipo mais apareceu nas tabelas acima) e deixar suas <b>observações para a Mari</b>.\n</callout>\n\n## Retorno da Mari\n\n<callout icon=\"💬\" color=\"gray_bg\">\nA Mari escreve aqui e na propriedade <b>Retorno da Mari</b>.\n</callout>",
+  "refs": [
+    {
+      "@ do perfil": "",
+      "Referência": "Referência 1",
+      "url": "https://app.notion.com/p/a582362317b982e5aa4201a11dc93a1d"
+    },
+    {
+      "@ do perfil": "",
+      "Referência": "Referência 2",
+      "url": "https://app.notion.com/p/4ef2362317b9836c921e01ae21b0cb61"
+    },
+    {
+      "@ do perfil": "",
+      "Referência": "Referência 3",
+      "url": "https://app.notion.com/p/2e52362317b982c4b70a813dcd13732a"
+    },
+    {
+      "@ do perfil": "",
+      "Referência": "Referência 4",
+      "url": "https://app.notion.com/p/0532362317b983da9c5a8123b35fa23f"
+    },
+    {
+      "@ do perfil": "",
+      "Referência": "Referência 5",
+      "url": "https://app.notion.com/p/f012362317b983caa5f28161256487f8"
+    }
+  ],
+  "notionFields": {},
+  "notionResearch": {
+    "archived": [],
+    "formats": [],
+    "fonts": [],
+    "links": []
+  }
+}
